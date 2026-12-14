@@ -1,0 +1,29 @@
+body{
+    Background-color: brown;
+}
+p {
+color: white;
+}
+
+h1{
+COLOR: WHITE;
+} 
+
+h2{
+color:white;
+}
+
+h3{
+Color: white;
+}
+
+a{
+padding-top: 10px;
+background-color: black;
+padding-bottom:  10px;
+padding-left: 10px;
+padding-right: 10px;
+text-decoration: none;
+color:red;
+}
+
